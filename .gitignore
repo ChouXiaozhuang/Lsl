@@ -1,0 +1,14 @@
+# 大文件（超出 GitHub 100MB 限制）
+*.7z
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# uv
+uv.lock
+
+# Typst 编译产物
+*.pdf

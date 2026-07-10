@@ -1,0 +1,83 @@
+﻿[conf]
+default-lang = "en"
+
+[lang.en]
+resume = "R茅sum茅"
+dear = "Dear"
+cover-letter = "Cover Letter"
+attached = "Attached"
+curriculum-vitae = "Curriculum Vitae"
+sincerely = "Sincerely"
+letter-position-pretext = "Job Application for"
+
+[lang.de]
+resume = "Lebenslauf"
+dear = "Sehr geehrte"
+cover-letter = "Anschreiben"
+attached = "Angeh盲ngt"
+curriculum-vitae = "Lebenslauf"
+sincerely = "Mit freundlichen Gr眉脽en"
+letter-position-pretext = "Bewerbung f眉r"
+
+[lang.gr]
+resume = "螔喂慰纬蟻伪蠁喂魏蠈"
+dear = "螒纬伪蟺畏蟿苇"
+cover-letter = "危蠀谓慰未蔚蠀蟿喂魏萎 螘蟺喂蟽蟿慰位萎"
+attached = "危蠀谓畏渭渭苇谓慰"
+curriculum-vitae = "螔喂慰纬蟻伪蠁喂魏蠈"
+sincerely = "螠蔚 蔚魏蟿委渭畏蟽畏"
+letter-position-pretext = "螒委蟿畏蟽畏 蔚蟻纬伪蟽委伪蟼 纬喂伪"
+
+[lang.pt]
+resume = "Curr铆culo"
+dear = "Caro(a)"
+cover-letter = "Carta de Apresenta莽茫o"
+attached = "Em anexo"
+curriculum-vitae = "Curr铆culo"
+sincerely = "Atenciosamente"
+letter-position-pretext = "Candidatura a emprego para"
+
+[lang.sp]
+resume = "Curr铆culum"
+dear = "Estimado"
+cover-letter = "Carta de Presentaci贸n"
+attached = "Adjunto"
+curriculum-vitae = "Curr铆culum"
+sincerely = "Sinceramente"
+letter-position-pretext = "Solicitud de empleo para"
+
+[lang.fr]
+resume = "Curriculum Vitae"
+dear = "Cher/Ch猫re"
+cover-letter = "Lettre de motivation"
+attached = "Ci-joint"
+curriculum-vitae = "Curriculum Vitae"
+sincerely = "Sinc猫rement"
+letter-position-pretext = "Demande d'emploi pour"
+
+[lang.ru]
+resume = "袪械蟹褞屑械"
+dear = "校胁邪卸邪械屑褘泄"
+cover-letter = "小芯锌褉芯胁芯写懈褌械谢褜薪芯械 锌懈褋褜屑芯"
+attached = "袩褉懈谢邪谐邪械褌褋褟"
+curriculum-vitae = "袘懈芯谐褉邪褎懈褔械褋泻邪褟 褋锌褉邪胁泻邪"
+sincerely = "袠褋泻褉械薪薪械"
+letter-position-pretext = "袟邪褟胁谢械薪懈械 芯 锌褉懈械屑械 薪邪 褉邪斜芯褌褍"
+
+[lang.zh]
+resume = "绠€鍘?
+dear = "浜茬埍鐨?
+cover-letter = "姹傝亴淇?
+attached = "闄勪欢"
+curriculum-vitae = "绠€鍘?
+sincerely = "鐪熻瘹鐨?
+letter-position-pretext = "鑱蜂綅鐢宠珛"
+
+[lang.it]
+resume = "Curriculum"
+dear = "Egregio"
+cover-letter = "Lettera di presentazione"
+attached = "Allegato"
+curriculum-vitae = "Curriculum Vitae"
+sincerely = "Cordiali saluti"
+letter-position-pretext = "Domanda di lavoro per"
